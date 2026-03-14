@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spend Money</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Profile at the top -->
+<div class="profile-container">
+    <img src="img/profile.png" alt="CJ Profile" class="profile-img"
+    onclick="openImage(this.src)">
+</div>
+
+<h1>Spend CJ's Money</h1>
+
+
+<!-- Money display -->
+<div class="money-container">
+    <div class="money" id="money">$100,000,000,000</div>
+</div>
+
+<div class="items">
+
+<!-- Original 5 Items with images -->
+
+<div class="item">
+    <img src="img/angelsburger.jpg" alt="Big Mac" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Angels Burger</h2>
+    <p>$2</p>
+    <div class="qty" id="qty-Big Mac">0</div>
+    <button class="sell" onclick="sellItem('Big Mac',2)">Sell</button>
+    <button class="buy" onclick="buyItem('Big Mac',2)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/iphone.jpg" alt="iPhone" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>iPhone</h2>
+    <p>$1,000</p>
+    <div class="qty" id="qty-iPhone">0</div>
+    <button class="sell" onclick="sellItem('iPhone',1000)">Sell</button>
+    <button class="buy" onclick="buyItem('iPhone',1000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/laptop.jpg" alt="Laptop" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Laptop</h2>
+    <p>$2,000</p>
+    <div class="qty" id="qty-Laptop">0</div>
+    <button class="sell" onclick="sellItem('Laptop',2000)">Sell</button>
+    <button class="buy" onclick="buyItem('Laptop',2000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/sportscar.png" alt="Sports Car" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Sports Car</h2>
+    <p>$150,000</p>
+    <div class="qty" id="qty-Sports Car">0</div>
+    <button class="sell" onclick="sellItem('Sports Car',150000)">Sell</button>
+    <button class="buy" onclick="buyItem('Sports Car',150000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/privatejet.png" alt="Private Jet" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Private Jet</h2>
+    <p>$40,000,000</p>
+    <div class="qty" id="qty-Private Jet">0</div>
+    <button class="sell" onclick="sellItem('Private Jet',40000000)">Sell</button>
+    <button class="buy" onclick="buyItem('Private Jet',40000000)">Buy</button>
+</div>
+
+<!-- 15 Luxury Items with images -->
+
+<div class="item">
+    <img src="img/ferrari.png" alt="Ferrari" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Ferrari</h2>
+    <p>$250,000</p>
+    <div class="qty" id="qty-Ferrari">0</div>
+    <button class="sell" onclick="sellItem('Ferrari',250000)">Sell</button>
+    <button class="buy" onclick="buyItem('Ferrari',250000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/yacht.png" alt="Yacht" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Yacht</h2>
+    <p>$7,500,000</p>
+    <div class="qty" id="qty-Yacht">0</div>
+    <button class="sell" onclick="sellItem('Yacht',7500000)">Sell</button>
+    <button class="buy" onclick="buyItem('Yacht',7500000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/cruiseship.png" alt="Cruise Ship" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Cruise Ship</h2>
+    <p>$930,000,000</p>
+    <div class="qty" id="qty-Cruise Ship">0</div>
+    <button class="sell" onclick="sellItem('Cruise Ship',930000000)">Sell</button>
+    <button class="buy" onclick="buyItem('Cruise Ship',930000000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/nbateam.png" alt="NBA Team" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>NBA Team</h2>
+    <p>$2,120,000,000</p>
+    <div class="qty" id="qty-NBA Team">0</div>
+    <button class="sell" onclick="sellItem('NBA Team',2120000000)">Sell</button>
+    <button class="buy" onclick="buyItem('NBA Team',2120000000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/mansion.png" alt="Mansion" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Mansion</h2>
+    <p>$15,000,000</p>
+    <div class="qty" id="qty-Mansion">0</div>
+    <button class="sell" onclick="sellItem('Mansion',15000000)">Sell</button>
+    <button class="buy" onclick="buyItem('Mansion',15000000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/diamondring.png" alt="Diamond Ring" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Diamond Ring</h2>
+    <p>$500,000</p>
+    <div class="qty" id="qty-Diamond Ring">0</div>
+    <button class="sell" onclick="sellItem('Diamond Ring',500000)">Sell</button>
+    <button class="buy" onclick="buyItem('Diamond Ring',500000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/luxurywatch.png" alt="Luxury Watch" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Luxury Watch</h2>
+    <p>$250,000</p>
+    <div class="qty" id="qty-Luxury Watch">0</div>
+    <button class="sell" onclick="sellItem('Luxury Watch',250000)">Sell</button>
+    <button class="buy" onclick="buyItem('Luxury Watch',250000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/privateisland.png" alt="Private Island" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Private Island</h2>
+    <p>$60,000,000</p>
+    <div class="qty" id="qty-Private Island">0</div>
+    <button class="sell" onclick="sellItem('Private Island',60000000)">Sell</button>
+    <button class="buy" onclick="buyItem('Private Island',60000000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/helicopter.png" alt="Helicopter" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Helicopter</h2>
+    <p>$3,500,000</p>
+    <div class="qty" id="qty-Helicopter">0</div>
+    <button class="sell" onclick="sellItem('Helicopter',3500000)">Sell</button>
+    <button class="buy" onclick="buyItem('Helicopter',3500000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/luxuryjetski.png" alt="Luxury Jet Ski" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>Luxury Jet Ski</h2>
+    <p>$25,000</p>
+    <div class="qty" id="qty-Luxury Jet Ski">0</div>
+    <button class="sell" onclick="sellItem('Luxury Jet Ski',25000)">Sell</button>
+    <button class="buy" onclick="buyItem('Luxury Jet Ski',25000)">Buy</button>
+</div>
+
+<div class="item">
+    <img src="img/formula1car.png" alt="Formula 1 Car" class="item-img"
+    onclick="openImage(this.src)">
+    <h2>F1 Car</h2>
+    <p>$54,000,000</p>
+    <div class="qty" id="qty-Formula 1 Car">0</div>
+    <button class="sell" onclick="sellItem('Formula 1 Car',54000000)">Sell</button>
+    <button class="buy" onclick="buyItem('Formula 1 Car',54000000)">Buy</button>
+</div>
+
+
+</div>
+
+<h2>Receipt</h2>
+<div class="receipt-container">
+  <ul id="receipt"></ul>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

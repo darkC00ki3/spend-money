@@ -1,0 +1,558 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+margin:0;
+padding:20px;
+}
+
+h1{
+margin-bottom:10px;
+}
+
+.money{
+font-size:32px;
+font-weight:bold;
+color:green;
+margin-bottom:30px;
+}
+
+.items{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.item{
+background:white;
+padding:20px;
+width:200px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+background:#007bff;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+background:white;
+margin:5px auto;
+width:300px;
+padding:10px;
+border-radius:5px;
+}
+
+body{
+font-family: Arial;
+background:linear-gradient(135deg,#e8f2ff,#f4f4f4);
+text-align:center;
+margin:0;
+padding:20px;
+}
+
+h1{
+margin-bottom:10px;
+}
+
+.money{
+font-size:40px;
+font-weight:bold;
+color:#1faa59;
+margin-bottom:30px;
+transition:transform .2s ease;
+}
+
+.money.bump{
+transform:scale(1.08);
+}
+
+.items{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.item{
+background:white;
+padding:20px;
+width:220px;
+border-radius:14px;
+box-shadow:0 6px 15px rgba(0,0,0,0.08);
+transition:transform .2s, box-shadow .2s;
+}
+
+.item:hover{
+transform:translateY(-6px);
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+button{
+border:none;
+padding:10px 16px;
+margin:5px;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+transition:transform .15s, opacity .15s;
+}
+
+button:active{
+transform:scale(.95);
+}
+
+.buy{
+background:#2ecc71;
+color:white;
+}
+
+.buy:hover{
+background:#27ae60;
+}
+
+.sell{
+background:#e74c3c;
+color:white;
+}
+
+.sell:hover{
+background:#c0392b;
+}
+
+.qty{
+font-size:18px;
+margin-top:5px;
+font-weight:bold;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+background:white;
+margin:5px auto;
+width:320px;
+padding:10px;
+border-radius:6px;
+box-shadow:0 3px 6px rgba(0,0,0,0.1);
+animation:fadeIn .3s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(6px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+.receipt-container {
+  max-height: 400px;       /* limits height */
+  overflow-y: auto;        /* adds scroll if too long */
+  border: 2px solid #ccc;
+  padding: 10px;
+  margin-top: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+#receipt {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#receipt li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  font-family: Arial, sans-serif;
+}
+
+#receipt li:last-child {
+  border-bottom: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+#receipt li span {
+  width: 33%;  /* 3 columns: item, qty, price */
+  text-align: left;
+}
+
+#receipt li span.price {
+  text-align: right;
+}
+
+.money-container {
+    position: sticky;   /* stays visible when scrolling */
+    top: 0;             /* sticks to top */
+    background: #fff;   /* match background so it overlays nicely */
+    padding: 10px 0;
+    border-bottom: 2px solid #ccc;
+    text-align: center;
+    z-index: 1000;      /* stay above other content */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.item-img {
+    width: 100px;      /* adjust as needed */
+    height: auto;
+    display: block;
+    margin: 0 auto 10px auto;  /* centered with space below */
+    border-radius: 8px; /* optional rounded corners */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Force all item images to same size */
+.item-img {
+    width: 150px;       /* width of the image */
+    height: 150px;      /* height of the image */
+    object-fit: cover;  /* crop/scale the image to fit the box */
+    display: block;
+    margin: 0 auto 10px auto; /* center and add spacing below */
+    border-radius: 10px; /* optional: rounded corners */
+}
+
+/* Profile styles */
+.profile-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.profile-img {
+    width: 100px;         /* circle width */
+    height: 100px;        /* circle height */
+    border-radius: 50%;   /* makes it a circle */
+    object-fit: cover;    /* crop image nicely */
+    border: 3px solid #ffd700; /* optional golden border */
+}
+
+.profile-container h2 {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+/* Lightbox background */
+#image-popup {
+    display: none; 
+    position: fixed;
+    z-index: 9999; 
+    padding-top: 60px; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; 
+    background-color: rgba(0,0,0,0.8);
+}
+
+/* Popup image */
+#image-popup img {
+    margin: auto;
+    display: block;
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #fff;
+    transition: transform 0.3s ease;
+}
+
+/* Close button */
+#image-popup span {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ================================
+   Safe Item Card Enhancements
+   (No overlays, no blocking clicks)
+================================ */
+
+/* Item hover pop and shadow */
+.item {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.18);
+    background: linear-gradient(135deg, #ffffff, #f1f7ff);
+}
+
+/* Item images float slightly (subtle animation) */
+@keyframes floatImg {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+}
+
+.item-img {
+    animation: floatImg 3s ease-in-out infinite;
+}
+
+/* Buttons glow safely */
+button.buy:hover {
+    box-shadow: 0 0 12px rgba(46,204,113,0.4);
+}
+
+button.sell:hover {
+    box-shadow: 0 0 12px rgba(231,76,60,0.4);
+}
+
+/* Profile image hover glow (does not block click) */
+.profile-img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #ffd700, 0 0 25px rgba(255,215,0,0.4);
+}
+
+/* Money bounce animation already handled via JS bump */
+
+/* Receipt hover effect (safe) */
+#receipt li:hover {
+    transform: scale(1.02);
+    background: #f0f8ff;
+}
+
+/* Popup image safe hover zoom */
+#image-popup img:hover {
+    transform: scale(1.02);
+}
+
+/* Smooth background gradient (safe) */
+body {
+    background: linear-gradient(135deg,#e8f2ff,#f4f4f4);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Global smooth transitions for hover effects */
+* {
+    transition: all 0.25s ease;
+}
+
+/* ================================
+   Flying coins
+================================ */
+.coin {
+    position: fixed;
+    font-size: 24px;
+    pointer-events: none;
+    z-index: 9999;
+    user-select: none;
+}
+
+/* ================================
+   Custom cursor
+================================ */
+body {
+    cursor: url('https://cdn-icons-png.flaticon.com/512/3135/3135715.png'), auto; /* golden cursor */
+}
+
+
+/* ================================
+   Money text glow
+================================ */
+.money {
+    color: #1faa59;
+    text-shadow: 0 0 8px #1faa59, 0 0 15px #27ae60;
+}
+
+/* ================================
+   Buy button pulse effect
+================================ */
+button.buy {
+    animation: pulseBuy 3s infinite;
+}
+
+@keyframes pulseBuy {
+    0%, 100% { box-shadow: 0 0 10px rgba(46,204,113,0.4); }
+    50% { box-shadow: 0 0 20px rgba(46,204,113,0.7); }
+}
+
+/* Sell button pulse */
+button.sell {
+    animation: pulseSell 3s infinite;
+}
+
+@keyframes pulseSell {
+    0%, 100% { box-shadow: 0 0 10px rgba(231,76,60,0.4); }
+    50% { box-shadow: 0 0 20px rgba(231,76,60,0.7); }
+}
+
+/* ================================
+   Profile image rotate slight
+================================ */
+.profile-img {
+    animation: rotateFloat 5s ease-in-out infinite;
+}
+
+@keyframes rotateFloat {
+    0%,100% { transform: rotate(0deg); }
+    50% { transform: rotate(5deg); }
+}
+
+/* ================================
+   Item hover glow outline
+================================ */
+.item:hover {
+    outline: 2px solid rgba(255,215,0,0.4);
+}
+
+/* ================================
+   Popup fade animation
+================================ */
+#image-popup.show {
+    animation: fadePopup 0.5s ease;
+}
+
+@keyframes fadePopup {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+/* ================================
+   Cursor dots/trails
+================================ */
+.cursor-dot {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    background: radial-gradient(circle, #ffd700, #ffea00);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 8px #ffd700, 0 0 15px rgba(255, 223, 0, 0.5);
+    transition: transform 0.1s ease, background 0.2s ease;
+}
+
+/* ================================
+   Item hover sparkle + shake
+================================ */
+@keyframes shakeHover {
+    0% { transform: translateY(0) rotate(0deg); }
+    25% { transform: translateY(-2px) rotate(1deg); }
+    50% { transform: translateY(2px) rotate(-1deg); }
+    75% { transform: translateY(-2px) rotate(1deg); }
+    100% { transform: translateY(0) rotate(0deg); }
+}
+
+.item:hover .item-img {
+    animation: shakeHover 0.5s ease infinite, floatTilt 4s ease-in-out infinite;
+    box-shadow: 0 12px 25px rgba(255,215,0,0.5), 0 8px 15px rgba(255,255,255,0.3);
+}
+
+/* Buy button sparkle pulse faster */
+button.buy {
+    animation: pulseBuy 1.5s infinite;
+}
+
+/* Sell button sparkle pulse faster */
+button.sell {
+    animation: pulseSell 1.5s infinite;
+}
+
+/* Money bounce + glow */
+.money.bump {
+    transform: scale(1.15);
+}
+
+/* Receipt slide + fade */
+#receipt li {
+    animation: slideInFade 0.5s ease forwards;
+}
+
+@keyframes slideInFade {
+    0% { opacity: 0; transform: translateX(-20px) scale(0.95); }
+    100% { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+/* Sparkles on click */
+.click-sparkle {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    background: radial-gradient(circle, #ffd700, #ffea00);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 10000;
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+    animation: sparkleFly 0.8s forwards;
+}
+
+@keyframes sparkleFly {
+    0% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(calc(-50% + 10px), calc(-50% - 30px)) scale(1.5); opacity: 1; }
+    100% { transform: translate(calc(-50% + 20px), calc(-50% - 60px)) scale(0); opacity: 0; }
+}
+
+/* Particle container */
+#bg-particles {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 0; /* behind all content */
+}
+
+/* Particle style */
+.bg-particle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: rgba(255, 223, 0, 0.7);
+    border-radius: 50%;
+    opacity: 0.6;
+    animation: floatParticle linear infinite;
+}
+
+@keyframes floatParticle {
+    0% { transform: translateY(100vh) translateX(0) scale(1); opacity: 0.6; }
+    100% { transform: translateY(-50px) translateX(20px) scale(0.5); opacity: 0; }
+}
+
+.money.bump::after {
+    content: "💸";
+    position: absolute;
+    font-size: 20px;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: moneyPop 0.8s ease forwards;
+}
+
+@keyframes moneyPop {
+    0% { transform: translateX(-50%) translateY(0) scale(1); opacity: 1; }
+    50% { transform: translateX(-50%) translateY(-30px) scale(1.3); opacity: 1; }
+    100% { transform: translateX(-50%) translateY(-60px) scale(0); opacity: 0; }
+}
